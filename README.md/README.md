@@ -87,6 +87,24 @@ streamlit run app.py
 - Email Alerts
 - Mobile Support
 
+## 📸 Screenshots
+
+### Login Page
+
+![Login](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Prediction Page
+
+![Prediction](screenshots/prediction.png)
+
+### AI Chatbot
+
+![Chatbot](screenshots/chatbot.png)
+
 ---
 
 ## 👩‍💻 Author
@@ -95,4 +113,4 @@ streamlit run app.py
 
 B.E. CSE (AI & ML)
 
-Chandigarh Universityx
+Chandigarh University
