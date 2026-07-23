@@ -227,6 +227,14 @@ else:
 
             history = pd.read_csv("report/history.csv")
             st.dataframe(history, use_container_width=True)
+            csv = history.to_csv(index=False).encode("utf-8")
+
+            st.download_button(
+            label="📥 Download Prediction History",
+            data=csv,
+            file_name="prediction_history.csv",
+            mime="text/csv"
+            )
 
         else:
 
