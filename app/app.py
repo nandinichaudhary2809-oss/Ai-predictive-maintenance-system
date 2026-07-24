@@ -148,6 +148,10 @@ else:
             })
 
             prediction = model.predict(data)
+            confidence = max(model.predict_proba(input_data)[0]) * 100
+
+            st.write(f"Confidence: {confidence:.2f}%")
+            st.progress(int(confidence))
             probability = model.predict_proba(data)
 
             confidence = max(probability[0])*100
